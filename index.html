@@ -1,4 +1,976 @@
+<!DOCTYPE html>
 
+<html lang="es">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Electricidad automotriz a domicilio. Diagnóstico y soluciones eléctricas para vehículos. Atención 24 horas, los 7 días de la semana.">
+
+  <meta name="theme-color" content="#ffffff">
+
+  <title>Electricidad Automotriz a Domicilio 24/7</title>
+
+  <style>
+
+    :root {
+
+      --dark: #17212b;
+
+      --blue: #24577b;
+
+      --text: #29333d;
+
+      --muted: #737e88;
+
+      --light: #f5f7f8;
+
+      --white: #ffffff;
+
+      --border: #e5e9ed;
+
+    }
+
+    * {
+
+      margin: 0;
+
+      padding: 0;
+
+      box-sizing: border-box;
+
+    }
+
+    html {
+
+      scroll-behavior: smooth;
+
+    }
+
+    body {
+
+      font-family: -apple-system, BlinkMacSystemFont,
+
+        "Segoe UI", Arial, sans-serif;
+
+      color: var(--text);
+
+      background: var(--white);
+
+      line-height: 1.6;
+
+    }
+
+    a {
+
+      color: inherit;
+
+      text-decoration: none;
+
+    }
+
+    .container {
+
+      width: min(1120px, 90%);
+
+      margin: auto;
+
+    }
+
+    /* NAVEGACIÓN */
+
+    header {
+
+      background: #fff;
+
+      border-bottom: 1px solid var(--border);
+
+      position: sticky;
+
+      top: 0;
+
+      z-index: 10;
+
+    }
+
+    .navbar {
+
+      min-height: 78px;
+
+      display: flex;
+
+      align-items: center;
+
+      justify-content: space-between;
+
+      gap: 20px;
+
+    }
+
+    .brand {
+
+      font-size: 15px;
+
+      font-weight: 750;
+
+      letter-spacing: -0.4px;
+
+      color: var(--dark);
+
+      line-height: 1.35;
+
+    }
+
+    .brand span {
+
+      display: block;
+
+      font-size: 10px;
+
+      letter-spacing: 2px;
+
+      font-weight: 500;
+
+      color: var(--muted);
+
+    }
+
+    nav {
+
+      display: flex;
+
+      gap: 27px;
+
+      align-items: center;
+
+    }
+
+    nav a {
+
+      font-size: 13px;
+
+      color: #515c66;
+
+    }
+
+    nav a:hover {
+
+      color: var(--blue);
+
+    }
+
+    .nav-contact {
+
+      border: 1px solid var(--dark);
+
+      padding: 10px 17px;
+
+      border-radius: 4px;
+
+      color: var(--dark);
+
+    }
+
+    /* PORTADA */
+
+    .hero {
+
+      padding: 90px 0;
+
+      background: var(--light);
+
+    }
+
+    .hero-grid {
+
+      display: grid;
+
+      grid-template-columns: 1fr 1fr;
+
+      align-items: center;
+
+      gap: 55px;
+
+    }
+
+    .eyebrow {
+
+      color: var(--blue);
+
+      font-size: 11px;
+
+      font-weight: 700;
+
+      letter-spacing: 2px;
+
+      text-transform: uppercase;
+
+      margin-bottom: 20px;
+
+    }
+
+    h1 {
+
+      font-size: clamp(36px, 5vw, 55px);
+
+      line-height: 1.12;
+
+      letter-spacing: -2px;
+
+      color: var(--dark);
+
+      margin-bottom: 23px;
+
+    }
+
+    .hero p {
+
+      color: var(--muted);
+
+      font-size: 16px;
+
+      max-width: 470px;
+
+      margin-bottom: 30px;
+
+    }
+
+    .button {
+
+      display: inline-block;
+
+      padding: 14px 23px;
+
+      background: var(--dark);
+
+      color: white;
+
+      border-radius: 4px;
+
+      font-size: 13px;
+
+      font-weight: 600;
+
+      transition: background .2s;
+
+    }
+
+    .button:hover {
+
+      background: var(--blue);
+
+    }
+
+    .hero-image {
+
+      width: 100%;
+
+      height: 370px;
+
+      object-fit: cover;
+
+      border-radius: 3px;
+
+      background: #dce2e7;
+
+    }
+
+    /* DISPONIBILIDAD */
+
+    .availability {
+
+      padding: 25px 0;
+
+      border-bottom: 1px solid var(--border);
+
+    }
+
+    .availability-grid {
+
+      display: flex;
+
+      align-items: center;
+
+      justify-content: space-between;
+
+      gap: 20px;
+
+      flex-wrap: wrap;
+
+    }
+
+    .availability strong {
+
+      color: var(--dark);
+
+      font-size: 14px;
+
+    }
+
+    .availability span {
+
+      color: var(--muted);
+
+      font-size: 13px;
+
+    }
+
+    /* SECCIONES */
+
+    section.content {
+
+      padding: 85px 0;
+
+    }
+
+    .section-heading {
+
+      max-width: 600px;
+
+      margin-bottom: 42px;
+
+    }
+
+    .section-heading h2 {
+
+      font-size: 34px;
+
+      line-height: 1.2;
+
+      color: var(--dark);
+
+      letter-spacing: -1px;
+
+      margin-bottom: 14px;
+
+    }
+
+    .section-heading p {
+
+      color: var(--muted);
+
+      font-size: 15px;
+
+    }
+
+    /* SERVICIOS */
+
+    .services {
+
+      display: grid;
+
+      grid-template-columns: repeat(3, 1fr);
+
+      gap: 18px;
+
+    }
+
+    .service {
+
+      border: 1px solid var(--border);
+
+      padding: 27px;
+
+      min-height: 190px;
+
+      border-radius: 4px;
+
+      transition: border-color .2s;
+
+    }
+
+    .service:hover {
+
+      border-color: var(--blue);
+
+    }
+
+    .service-number {
+
+      font-size: 12px;
+
+      color: var(--blue);
+
+      font-weight: 700;
+
+      margin-bottom: 24px;
+
+    }
+
+    .service h3 {
+
+      color: var(--dark);
+
+      font-size: 17px;
+
+      margin-bottom: 9px;
+
+    }
+
+    .service p {
+
+      color: var(--muted);
+
+      font-size: 13px;
+
+      line-height: 1.7;
+
+    }
+
+    /* EMPRESA */
+
+    .about {
+
+      background: var(--light);
+
+    }
+
+    .about-grid {
+
+      display: grid;
+
+      grid-template-columns: 1fr 1fr;
+
+      gap: 65px;
+
+      align-items: center;
+
+    }
+
+    .about h2 {
+
+      color: var(--dark);
+
+      font-size: 34px;
+
+      line-height: 1.2;
+
+      margin-bottom: 20px;
+
+      letter-spacing: -1px;
+
+    }
+
+    .about p {
+
+      color: var(--muted);
+
+      font-size: 15px;
+
+      margin-bottom: 17px;
+
+    }
+
+    .about-image {
+
+      width: 100%;
+
+      height: 330px;
+
+      object-fit: cover;
+
+      border-radius: 3px;
+
+    }
+
+    /* CONTACTO */
+
+    .contact {
+
+      background: var(--dark);
+
+      color: white;
+
+      text-align: center;
+
+      padding: 85px 20px;
+
+    }
+
+    .contact h2 {
+
+      font-size: 35px;
+
+      margin-bottom: 16px;
+
+    }
+
+    .contact p {
+
+      color: #c2cbd3;
+
+      font-size: 15px;
+
+      max-width: 530px;
+
+      margin: 0 auto 28px;
+
+    }
+
+    .contact .button {
+
+      background: white;
+
+      color: var(--dark);
+
+    }
+
+    /* PIE DE PÁGINA */
+
+    footer {
+
+      padding: 30px 0;
+
+      background: #111a22;
+
+      color: #aeb9c2;
+
+      font-size: 12px;
+
+    }
+
+    .footer-grid {
+
+      display: flex;
+
+      justify-content: space-between;
+
+      gap: 20px;
+
+      flex-wrap: wrap;
+
+    }
+
+    /* MÓVILES */
+
+    @media (max-width: 760px) {
+
+      .navbar {
+
+        min-height: 68px;
+
+      }
+
+      nav {
+
+        gap: 13px;
+
+      }
+
+      nav a {
+
+        font-size: 11px;
+
+      }
+
+      .nav-contact {
+
+        display: none;
+
+      }
+
+      .hero {
+
+        padding: 60px 0;
+
+      }
+
+      .hero-grid,
+
+      .about-grid {
+
+        grid-template-columns: 1fr;
+
+        gap: 30px;
+
+      }
+
+      .hero-image {
+
+        height: 245px;
+
+      }
+
+      h1 {
+
+        font-size: 39px;
+
+      }
+
+      section.content {
+
+        padding: 65px 0;
+
+      }
+
+      .services {
+
+        grid-template-columns: 1fr;
+
+      }
+
+      .service {
+
+        min-height: auto;
+
+      }
+
+      .about-image {
+
+        height: 245px;
+
+      }
+
+      .section-heading h2,
+
+      .about h2,
+
+      .contact h2 {
+
+        font-size: 29px;
+
+      }
+
+    }
+
+    @media (max-width: 380px) {
+
+      .brand {
+
+        font-size: 12px;
+
+      }
+
+      nav {
+
+        gap: 9px;
+
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+<header>
+
+  <div class="container navbar">
+
+    <a href="#" class="brand">
+
+      ELECTRICIDAD AUTOMOTRIZ
+
+      <span>A DOMICILIO · 24/7</span>
+
+    </a>
+
+    <nav>
+
+      <a href="#inicio">Inicio</a>
+
+      <a href="#servicios">Servicios</a>
+
+      <a href="#empresa">Empresa</a>
+
+      <a href="#contacto">Contacto</a>
+
+    </nav>
+
+  </div>
+
+</header>
+
+<main>
+
+  <section class="hero" id="inicio">
+
+    <div class="container hero-grid">
+
+      <div>
+
+        <div class="eyebrow">
+
+          Servicio automotriz especializado
+
+        </div>
+
+        <h1>
+
+          Electricidad automotriz donde la necesites.
+
+        </h1>
+
+        <p>
+
+          Soluciones eléctricas para tu vehículo,
+
+          con atención a domicilio, emergencias
+
+          y trabajos programados durante las
+
+          24 horas del día.
+
+        </p>
+
+        <a href="#servicios" class="button">
+
+          CONOCER SERVICIOS
+
+        </a>
+
+      </div>
+
+      <img
+
+        class="hero-image"
+
+        src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1100&q=85"
+
+        alt="Trabajo de mantenimiento automotriz"
+
+      >
+
+    </div>
+
+  </section>
+
+  <div class="availability">
+
+    <div class="container availability-grid">
+
+      <strong>Atención 24 horas · 7 días a la semana</strong>
+
+      <span>Emergencias y trabajos programados</span>
+
+    </div>
+
+  </div>
+
+  <section class="content" id="servicios">
+
+    <div class="container">
+
+      <div class="section-heading">
+
+        <div class="eyebrow">Nuestros servicios</div>
+
+        <h2>Soluciones para los sistemas eléctricos de tu vehículo.</h2>
+
+        <p>
+
+          Atención orientada a identificar y resolver
+
+          problemas eléctricos automotrices.
+
+        </p>
+
+      </div>
+
+      <div class="services">
+
+        <article class="service">
+
+          <div class="service-number">01 / DIAGNÓSTICO</div>
+
+          <h3>Diagnóstico eléctrico</h3>
+
+          <p>
+
+            Revisión y detección de posibles
+
+            fallas en los sistemas eléctricos.
+
+          </p>
+
+        </article>
+
+        <article class="service">
+
+          <div class="service-number">02 / ENERGÍA</div>
+
+          <h3>Baterías y carga</h3>
+
+          <p>
+
+            Inspección de baterías y sistemas
+
+            de carga del vehículo.
+
+          </p>
+
+        </article>
+
+        <article class="service">
+
+          <div class="service-number">03 / ARRANQUE</div>
+
+          <h3>Motor de partida</h3>
+
+          <p>
+
+            Revisión del sistema de arranque
+
+            y problemas de encendido.
+
+          </p>
+
+        </article>
+
+        <article class="service">
+
+          <div class="service-number">04 / ILUMINACIÓN</div>
+
+          <h3>Luces automotrices</h3>
+
+          <p>
+
+            Inspección de iluminación,
+
+            conexiones y circuitos.
+
+          </p>
+
+        </article>
+
+        <article class="service">
+
+          <div class="service-number">05 / COMPONENTES</div>
+
+          <h3>Alternadores</h3>
+
+          <p>
+
+            Revisión del funcionamiento
+
+            del sistema de generación eléctrica.
+
+          </p>
+
+        </article>
+
+        <article class="service">
+
+          <div class="service-number">06 / REPARACIÓN</div>
+
+          <h3>Reparaciones eléctricas</h3>
+
+          <p>
+
+            Evaluación y reparación de
+
+            fallas eléctricas automotrices.
+
+          </p>
+
+        </article>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="content about" id="empresa">
+
+    <div class="container about-grid">
+
+      <div>
+
+        <div class="eyebrow">Nuestra empresa</div>
+
+        <h2>Asistencia automotriz directamente donde estés.</h2>
+
+        <p>
+
+          Somos un servicio de electricidad automotriz
+
+          a domicilio, enfocado en brindar atención
+
+          responsable y soluciones para diferentes
+
+          necesidades eléctricas del vehículo.
+
+        </p>
+
+        <p>
+
+          Atendemos emergencias y trabajos programados,
+
+          con disponibilidad las 24 horas del día,
+
+          los 7 días de la semana.
+
+        </p>
+
+      </div>
+
+      <img
+
+        class="about-image"
+
+        src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=1000&q=85"
+
+        alt="Servicio y mantenimiento de vehículos"
+
+      >
+
+    </div>
+
+  </section>
+
+  <section class="contact" id="contacto">
+
+    <div class="container">
+
+      <div class="eyebrow">Estamos disponibles 24/7</div>
+
+      <h2>¿Necesitas asistencia para tu vehículo?</h2>
+
+      <p>
+
+        Contáctanos para consultar disponibilidad,
+
+        coordinar una visita o solicitar información
+
+        sobre nuestros servicios.
+
+      </p>
+
+      <a href="mailto:CONTACTO@TUDOMINIO.CL"
+
+         class="button">
+
+        SOLICITAR INFORMACIÓN
+
+      </a>
+
+    </div>
+
+  </section>
+
+</main>
+
+<footer>
+
+  <div class="container footer-grid">
+
+    <span>Electricidad Automotriz a Domicilio 24/7</span>
+
+    <span>© 2026 · Todos los derechos reservados.</span>
+
+  </div>
+
+</footer>
+
+</body>
+
+</html>
 <!DOCTYPE html>
 <html lang="es">
 <head>
